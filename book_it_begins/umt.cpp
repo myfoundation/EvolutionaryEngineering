@@ -25,8 +25,8 @@ Step **ROM; // Программа для УМТ
 void UMT_Run(int in)
 {
     Step step = ROM[state][in];
-    action_handler(step.state, step.action);
     state = step.state;
+    action_handler(step.state, step.action);
 }
 
 /* --- Загрузчик программы в УМТ (ROM Loader) --- */
